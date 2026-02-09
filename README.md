@@ -54,8 +54,9 @@ The system is built on three logical schemas:
 3. **`SECURITY` (Audit):**
 * `AUDIT_LOG`: Tracks all data modifications for compliance.
 
-
-
+**ER DIAGRAM**
+<img width="1212" height="1275" alt="image" src="https://github.com/user-attachments/assets/3fa4cc67-f577-41a8-8138-b46064e5b85e" />
+Created using Graphviz
 ---
 
 ## 🚀 Getting Started
