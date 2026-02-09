@@ -109,10 +109,11 @@ streamlit run app.py
 ## 📂 Project Structure
 
 ```text
-├── 01_DDL/               # Database setup & Table creation
-├── 02_DML/               # Data generation & Seeding scripts
-├── 03_Procedures/        # Stored Procedures & Automation
-├── 04_Analytics/         # Advanced SQL Queries for Reporting
+├── DDL/               # Database setup & Table creation
+├── DML/               # Data generation & Seeding scripts
+├── Procedures/        # Stored Procedures & Automation
+├── Analytics/         # Advanced SQL Queries for Reporting
+├── Security/         # Roles defined for access control
 ├── app.py                # Main Streamlit Application
 ├── requirements.txt      # Python dependencies
 └── README.md             # Project Documentation
